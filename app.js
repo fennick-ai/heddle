@@ -120,7 +120,7 @@ function level(idx){
     tcv=clothCanvas(d,null,availSide);tcv._pad=18;
     const wrap=el('div',{class:'tcwrap'});wrap.append(tcv);
     const lab=document.createElement('canvas');lab.className='labels';
-    tgtHost.append(wrap);targetCard=el('div',{class:'card2'},el('h3',null,'Match this cloth'),tgtHost);
+    tgtHost.append(wrap);targetCard=el('div',{class:'card2 tcard'},el('h3',null,'Match this cloth'),tgtHost);
     paintCloth(tcv,lv._d,tgt.D);
   }
   const brushPal=lv.colour?palette(editor):null;
@@ -146,7 +146,7 @@ function level(idx){
   if(targetCard)side.insert?0:0;
   const left=el('div',{class:'left'},el('div',{class:'card2'},el('h3',null,'Your draft'),brushPal,ed,colTools,tools,how,hintBox),status);
   const rules=el('div',{class:'rules'});
-  if(isBrief)side.prepend(el('div',{class:'card2'},el('h3',null,'The brief'),rules));
+  if(isBrief)side.prepend(el('div',{class:'card2 tcard'},el('h3',null,'The brief'),rules));
   else side.prepend(targetCard);
   view.append(head,el('div',{class:'lvgrid'},left,side));editor.setDraft(d);window.addEventListener('resize',onResize);
   dbg.status=()=>st;

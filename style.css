@@ -50,3 +50,4 @@ select,input.num{font:inherit;font-size:14px;padding:2px 6px;border:1px solid #8
 .mk{display:inline-block;width:16px;height:16px;vertical-align:-2px;margin-right:6px;background:repeating-linear-gradient(90deg,#f6d98a 0 3px,transparent 3px 6px),repeating-linear-gradient(0deg,#c79a3b 0 3px,transparent 3px 6px);background-blend-mode:normal;border-radius:2px}
 .stars{display:inline-flex;gap:3px;vertical-align:middle}.star{display:inline-block;width:14px;height:14px;background:#cdbf9b;clip-path:polygon(50% 0,62% 36%,98% 38%,69% 59%,79% 94%,50% 73%,21% 94%,31% 59%,2% 38%,38% 36%)}.star.on{background:#d9a21b}
 .bigstars .star{width:44px;height:44px}.bigstars{display:flex;justify-content:center;margin:10px 0}.bigstars .stars{gap:8px}
+@media(max-width:900px){.lvgrid{display:flex;flex-direction:column}.side{display:contents}.tcard{order:-1}.left{order:0}.side .card2:not(.tcard){order:1}}
